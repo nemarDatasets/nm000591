@@ -1,0 +1,22 @@
+{
+  "trial_type": {
+    "Levels": {
+      "epoch": "one release epoch (3 s, -1 to +2 s around picture onset)",
+      "picture_onset": "time zero of the epoch (release Time vector = 0)",
+      "vocal_response_onset": "picture onset + response time from DENOVIS_Rts_MIA.xlsx (only when inside the epoch)"
+    }
+  },
+  "epoch": {
+    "Description": "1-based index of the epoch in the release array (third dimension of F)"
+  },
+  "trial_order": {
+    "Description": "'order' column of DENOVIS_Rts_MIA.xlsx for this epoch (rows with indata = 1, in order); n/a when the counts do not match"
+  },
+  "response_time": {
+    "Description": "naming response time from DENOVIS_Rts_MIA.xlsx (RT, ms in the release) converted to seconds",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "0-based sample in the concatenated run"
+  }
+}

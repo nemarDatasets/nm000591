@@ -1,0 +1,36 @@
+{
+  "Name": "Picture-naming SEEG epochs, companion dataset to the MIA toolbox (Dubarry et al.) - private NEMAR copy, derivative",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "A.-Sophie Dubarry",
+    "Catherine Liégeois-Chauvel",
+    "Agnès Trébuchon",
+    "Christian Bénar",
+    "F.-Xavier Alario"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.4767855 and Dubarry AS, Llorens A, Trébuchon A, Carron R, Liégeois-Chauvel C, Bénar CG, Alario FX. Estimating parallel processing in a language task using single-trial intracerebral electroencephalography. Psychol Sci 2017;28:414-426, doi:10.1177/0956797616681296.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.4767855",
+    "https://doi.org/10.1177/0956797616681296",
+    "https://github.com/annesodub/mia",
+    "http://www.neurotrack.fr/mia/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.4767855",
+      "URL": "https://zenodo.org/records/4767855"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' MIA database export",
+      "Description": "Single-trial epochs (-1 to +2 s around picture onset) at 1000 Hz, as released (PT_xx_signal_LFP.mat)."
+    },
+    {
+      "Name": "dep1023_conv.py",
+      "Description": "Epochs concatenated per patient into BrainVision float32 runs (bit-identical values); release files kept in sourcedata/. Code in code/."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No contact coordinates in the release; only the authors' side and region labels (loc_table_MIA.xlsx). x, y, z = n/a."
+}

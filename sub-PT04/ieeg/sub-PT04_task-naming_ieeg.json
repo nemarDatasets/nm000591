@@ -1,0 +1,15 @@
+{
+  "TaskName": "naming",
+  "TaskDescription": "Picture naming (Dubarry et al. 2017, Psychological Science): pictures named aloud; release epochs of 3 s, -1 s to +2 s around picture onset",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "not stated in the release",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "intracerebral depth electrodes (SEEG) implanted for clinical epilepsy evaluation (Dubarry et al. 2017)",
+  "SEEGChannelCount": 129,
+  "ECOGChannelCount": 0,
+  "RecordingType": "epoched",
+  "EpochLength": 3.0,
+  "RecordingDuration": 276.0
+}

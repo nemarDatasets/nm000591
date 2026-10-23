@@ -1,0 +1,11 @@
+{
+  "release_id": {
+    "Description": "Patient code in the release file names (PT_xx)"
+  },
+  "n_epochs": {
+    "Description": "number of picture-naming epochs in the release file"
+  },
+  "n_channels": {
+    "Description": "number of contacts in the release file"
+  }
+}

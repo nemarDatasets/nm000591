@@ -1,0 +1,25 @@
+{
+ "mode": "dubarry",
+ "runs": 15,
+ "subjects": [
+  "sub-PT02",
+  "sub-PT03",
+  "sub-PT04",
+  "sub-PT05",
+  "sub-PT06",
+  "sub-PT07",
+  "sub-PT10",
+  "sub-PT12",
+  "sub-PT16",
+  "sub-PT17",
+  "sub-PT18",
+  "sub-PT22",
+  "sub-PT24",
+  "sub-PT27",
+  "sub-PT29"
+ ],
+ "n_subjects": 15,
+ "hours": 1.0891666666666666,
+ "rt_all": true,
+ "sourcedata_identical_after_header": true
+}

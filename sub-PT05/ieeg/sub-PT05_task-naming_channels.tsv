@@ -1,0 +1,118 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+CCp2	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp3	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp4	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp5	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp6	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp7	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp8	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp9	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp10	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp11	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp12	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp13	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp14	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CCp15	SEEG	n/a	n/a	n/a	1000.0	n/a	CCp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp1	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp2	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp3	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp4	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp5	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp6	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp7	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp8	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp9	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp10	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp11	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp12	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp13	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp14	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+CRp15	SEEG	n/a	n/a	n/a	1000.0	n/a	CRp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+OFp1	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+OFp2	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+OFp3	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+OFp4	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+OFp5	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+OFp6	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+OFp7	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PrG
+OFp8	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PrG
+OFp9	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PrG
+OFp10	SEEG	n/a	n/a	n/a	1000.0	n/a	OFp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+OR1	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region mORG
+OR2	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region mORG
+OR3	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region blanc
+OR4	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR5	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR6	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR7	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR8	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR9	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR10	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR11	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR12	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR13	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR14	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+OR15	SEEG	n/a	n/a	n/a	1000.0	n/a	OR	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region lesion
+ORp1	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region pORG
+ORp2	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region pORG
+ORp3	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region IFG
+ORp4	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region IFG
+ORp5	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region IFG
+ORp6	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region IFG
+ORp7	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+ORp8	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region MFG
+ORp9	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region MFG
+ORp10	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region blanc
+ORp11	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region MFG
+ORp13	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+ORp14	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+ORp15	SEEG	n/a	n/a	n/a	1000.0	n/a	ORp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+PM1	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region SFGM
+PM2	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region SFGM
+PM3	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region SFGL
+PM4	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region SFGL
+PM5	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+PM6	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+PM7	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+PM8	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+PM9	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+PM10	SEEG	n/a	n/a	n/a	1000.0	n/a	PM	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+PMp1	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp2	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp3	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp4	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp5	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp6	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp7	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp8	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp9	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+PMp10	SEEG	n/a	n/a	n/a	1000.0	n/a	PMp	good	n/a	intracerebral contact (release label); not in loc_table_MIA.xlsx
+SA1	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region PCL
+SA2	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region PCL
+SA3	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region blanc
+SA4	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region SFGL
+SA5	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region blanc
+SA6	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region blanc
+SA7	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region PrG
+SA8	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region PrG
+SA9	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region PrG
+SA10	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+SA11	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+SA12	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+SA14	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+SA15	SEEG	n/a	n/a	n/a	1000.0	n/a	SA	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side R, region out
+SAp1	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PCL
+SAp2	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PCL
+SAp3	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PrG
+SAp4	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PrG
+SAp5	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PrG
+SAp6	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region PrG
+SAp7	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp8	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp9	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp10	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp11	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp12	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp13	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp14	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out
+SAp15	SEEG	n/a	n/a	n/a	1000.0	n/a	SAp	good	n/a	intracerebral contact (release label); loc_table_MIA.xlsx: side L, region out

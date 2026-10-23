@@ -1,0 +1,9 @@
+{
+  "SpatialReference": "none: the release has no electrode coordinates",
+  "hemisphere": {
+    "Description": "Lateralization column of loc_table_MIA.xlsx (R/L)"
+  },
+  "region_release": {
+    "Description": "Region column of loc_table_MIA.xlsx, verbatim (authors' anatomical abbreviation; 'blanc' = French for white matter as used by the authors)"
+  }
+}
