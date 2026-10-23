@@ -1,0 +1,90 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "A.-Sophie Dubarry": {
+      "orcid": "0000-0002-6096-4835",
+      "affiliations": [
+        {
+          "name": "Aix Marseille Univ, CNRS, LPL, LPC, Aix-en-Provence, France"
+        }
+      ]
+    },
+    "Catherine Liégeois-Chauvel": {},
+    "Agnès Trébuchon": {},
+    "Christian Bénar": {},
+    "F.-Xavier Alario": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.4767855",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1177/0956797616681296",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000591",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000591",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.4767854",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Picture-naming SEEG epochs, companion dataset to the MIA toolbox (Dubarry et al.) - private NEMAR copy, derivative",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "3.22 GB (46 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A derivative BIDS conversion of intracerebral EEG (stereo-EEG) single-trial epochs recorded from 15 patients performing a picture-naming task. Epochs span -1 to +2 s around picture onset at 1000 Hz (1307 epochs in total) and are concatenated per patient into BrainVision runs. The data accompany the MIA open-source toolbox for multi-patient intracerebral EEG analysis, with events for picture onset and vocal response onset plus electrode region labels. The data were collected by Anais Llorens and derive from the openly released Zenodo record 10.5281/zenodo.4767855 (CC-BY-4.0).",
+  "methods_description": "Human intracranial recordings were collected during a picture naming task and organized as a MIA database. Single-trial 3 s epochs sampled at 1000 Hz were concatenated per patient into float32 BrainVision runs with values identical to the release. Events include picture onset and vocal response onset derived from response times, and electrode side and region labels come from the authors' localization table.",
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "picture naming"
+    },
+    {
+      "term": "language production"
+    },
+    {
+      "term": "single-trial analysis"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "22defae993ceaa33cac8c9eaab85c2371c81904529aafcf4b674377408ccd2c1"
+}
