@@ -1,5 +1,5 @@
 {
-  "Name": "Picture-naming SEEG epochs, companion dataset to the MIA toolbox (Dubarry et al.) - private NEMAR copy, derivative",
+  "Name": "Picture-naming stereo-EEG epochs (MIA toolbox companion dataset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -32,5 +32,9 @@
       "Name": "dep1023_conv.py",
       "Description": "Epochs concatenated per patient into BrainVision float32 runs (bit-identical values); release files kept in sourcedata/. Code in code/."
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Comité de Protection des Personnes (CPP, France); written informed consent from patients or legal representatives (Dubarry et al. 2017, Psychological Science 28(4):414-426, doi:10.1177/0956797616681296)."
   ]
 }
