@@ -36,5 +36,6 @@
   "Version": "1.0.4",
   "EthicsApprovals": [
     "Comité de Protection des Personnes (CPP, France); written informed consent from patients or legal representatives (Dubarry et al. 2017, Psychological Science 28(4):414-426, doi:10.1177/0956797616681296)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000591"
 }
