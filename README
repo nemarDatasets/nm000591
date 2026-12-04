@@ -1,11 +1,14 @@
-# Picture-naming SEEG epochs (MIA companion dataset, Dubarry et al.) - DERIVATIVE
+# Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)
 
-NEMAR BIDS release of Zenodo record 10.5281/zenodo.4767855 (concept 10.5281/zenodo.4767854). The record is openly released under the licence quoted below.
+## What this dataset is
+
+BIDS (derivative) iEEG dataset: Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA). This deposit contains 15 participant(s); 15 iEEG recording(s); task(s): naming. Source record: https://zenodo.org/records/4767855.
+Derivative NEMAR BIDS release of picture-naming SEEG epochs from Zenodo record 10.5281/zenodo.4767855 (concept 10.5281/zenodo.4767854). The record is openly released under the licence quoted below.
 
 
 ## Citation and contact
 
-A.-Sophie Dubarry, Catherine Liégeois-Chauvel, Agnès Trébuchon, Christian Bénar, F.-Xavier Alario. "Picture-naming SEEG epochs (MIA companion dataset, Dubarry et al.) - DERIVATIVE". https://zenodo.org/records/4767855. This deposit is a signal-identical BIDS conversion of that release.
+A.-Sophie Dubarry, Catherine Liégeois-Chauvel, Agnès Trébuchon, Christian Bénar, F.-Xavier Alario. "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)". https://zenodo.org/records/4767855. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 - Zenodo: "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)",
@@ -47,3 +50,7 @@ Comité de Protection des Personnes (CPP, France); written informed consent from
 ## At a glance
 
 - 15 participant(s); task(s): naming (conversion is signal-identical).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' MIA database export, dep1023_conv.py without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.

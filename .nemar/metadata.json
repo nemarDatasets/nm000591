@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Picture-naming SEEG epochs (MIA companion dataset, Dubarry et al.) - DERIVATIVE",
+  "title": "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)",
   "description": "Single-trial stereo-EEG (intracerebral) epochs from 15 epilepsy patients performing a picture-naming task, converted to BIDS from the MIA companion dataset. Each 3 s epoch spans -1 to +2 s around picture onset at 1000 Hz. The data support multi-patient intracerebral analyses of language production and parallel processing. The release includes events with picture onset and vocal response times, and electrode labels for side and region.",
   "methods_description": "Epochs of 3 s (-1 to +2 s around picture onset, 1000 Hz) were released per patient as MAT files from a MIA database. They were concatenated per patient into BrainVision float32 runs with bit-identical values. Events include picture onset and vocal response onset derived from response time spreadsheets. Participants gave written informed consent under CPP (France) approval.",
   "license": "CC-BY-4.0",

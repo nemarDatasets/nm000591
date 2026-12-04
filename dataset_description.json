@@ -1,5 +1,5 @@
 {
-  "Name": "Picture-naming SEEG epochs (MIA companion dataset, Dubarry et al.) - DERIVATIVE",
+  "Name": "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -33,7 +33,7 @@
       "Description": "Epochs concatenated per patient into BrainVision float32 runs (bit-identical values); release files kept in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "Comité de Protection des Personnes (CPP, France); written informed consent from patients or legal representatives (Dubarry et al. 2017, Psychological Science 28(4):414-426, doi:10.1177/0956797616681296)."
   ]

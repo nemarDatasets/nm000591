@@ -1,3 +1,8 @@
+1.0.4 2026-12-04
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.
