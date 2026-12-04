@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)",
-  "description": "Single-trial stereo-EEG (intracerebral) epochs from 15 epilepsy patients performing a picture-naming task, converted to BIDS from the MIA companion dataset. Each 3 s epoch spans -1 to +2 s around picture onset at 1000 Hz. The data support multi-patient intracerebral analyses of language production and parallel processing. The release includes events with picture onset and vocal response times, and electrode labels for side and region.",
-  "methods_description": "Epochs of 3 s (-1 to +2 s around picture onset, 1000 Hz) were released per patient as MAT files from a MIA database. They were concatenated per patient into BrainVision float32 runs with bit-identical values. Events include picture onset and vocal response onset derived from response time spreadsheets. Participants gave written informed consent under CPP (France) approval.",
+  "description": "A BIDS derivative iEEG (stereo-EEG) dataset of single-trial epochs from 15 patients performing a picture-naming task. Epochs span -1 to +2 s around picture onset at 1000 Hz and were originally organized as a MIA (Multi-patient Intracerebral EEG Analysis) toolbox database. The BIDS conversion is signal-identical to the Zenodo release and includes events with vocal response onsets and electrode region labels.",
+  "methods_description": "Intracranial EEG was recorded from patients during a picture naming task. Single-trial epochs of 3 s (-1 to +2 s around picture onset) were sampled at 1000 Hz. In the BIDS conversion, each patient's epochs were concatenated into one BrainVision float32 run, with response times taken from the authors' spreadsheet.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,10 +22,13 @@
   },
   "keywords": [
     {
-      "term": "SEEG"
+      "term": "intracerebral EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "iEEG"
     },
     {
       "term": "picture naming"
@@ -37,7 +40,9 @@
       "term": "single-trial analysis"
     },
     {
-      "term": "epilepsy"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -64,7 +69,7 @@
     {
       "identifier": "10.5281/zenodo.4767854",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -86,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a42e93a65501b0b3812f74ef4223f1f7818954d8b28d9d7b77563b44a1aa08aa"
+  "source_hash": "ff325307110060b9bcb68c8bfa2386533095964c92d876654f135119374020eb"
 }
