@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)",
-  "description": "A BIDS derivative of intracerebral (stereo-EEG) recordings from 15 epilepsy patients performing a picture-naming task. It contains single-trial epochs (-1 to +2 s around picture onset, 1000 Hz), 1307 epochs in total, originally organized for the Multi-patient Intracerebral EEG Analysis (MIA) open-source toolbox. The conversion is signal-identical to the Zenodo release, with epochs concatenated per patient and event and electrode annotations added.",
-  "methods_description": "Patients performed a picture-naming task while intracerebral EEG was recorded. Single-trial epochs of 3 s (-1 to +2 s around picture onset) were sampled at 1000 Hz and exported from the MIA database. They were concatenated per patient into BrainVision float32 runs with bit-identical values. Events include picture onset and vocal response onset derived from response times.",
+  "description": "A BIDS derivative release of intracranial (stereo-EEG) recordings from 15 patients performing a picture-naming task. It contains single-trial epochs (-1 to +2 s around picture onset, 1000 Hz), 1307 in total, originally organized for the Multi-patient Intracerebral EEG Analysis (MIA) open-source toolbox. Epochs are concatenated per patient into BrainVision runs with signal values identical to the original Zenodo release.",
+  "methods_description": "Patients performed a picture-naming task during intracerebral EEG recording. Single-trial epochs of 3 s (-1 to +2 s around picture onset) were sampled at 1000 Hz. Events include picture onset and vocal response onset, with response times taken from the authors' spreadsheet. Electrode side and region labels come from the authors' localization table; no coordinates were provided.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,7 +22,7 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "stereo-EEG"
@@ -40,9 +40,6 @@
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "epilepsy"
     }
   ],
   "related_identifiers": [
