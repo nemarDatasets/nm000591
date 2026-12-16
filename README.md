@@ -10,7 +10,7 @@ Derivative NEMAR BIDS release of picture-naming SEEG epochs from Zenodo record 1
 
 ## Citation and contact
 
-A.-Sophie Dubarry, Catherine Liégeois-Chauvel, Agnès Trébuchon, Christian Bénar, F.-Xavier Alario. "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)". https://zenodo.org/records/4767855. This deposit is a signal-identical BIDS conversion of that release.
+A.-Sophie Dubarry, Catherine Liégeois-Chauvel, Agnès Trébuchon, Christian Bénar, F.-Xavier Alario. "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)". https://zenodo.org/records/4767855. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source and licence
 - Zenodo: "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)",
@@ -51,7 +51,7 @@ Comité de Protection des Personnes (CPP, France); written informed consent from
 
 ## At a glance
 
-- 15 participant(s); task(s): naming (conversion is signal-identical).
+- 15 participant(s); task(s): naming (conversion is converted from upstream recordings).
 
 ## Conversion
 

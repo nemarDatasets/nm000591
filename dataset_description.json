@@ -5,12 +5,12 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "A.-Sophie Dubarry",
-    "Catherine Liégeois-Chauvel",
-    "Agnès Trébuchon",
-    "Christian Bénar",
+    "Catherine Li\u00e9geois-Chauvel",
+    "Agn\u00e8s Tr\u00e9buchon",
+    "Christian B\u00e9nar",
     "F.-Xavier Alario"
   ],
-  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.4767855 and Dubarry AS, Llorens A, Trébuchon A, Carron R, Liégeois-Chauvel C, Bénar CG, Alario FX. Estimating parallel processing in a language task using single-trial intracerebral electroencephalography. Psychol Sci 2017;28:414-426, doi:10.1177/0956797616681296.",
+  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.4767855 and Dubarry AS, Llorens A, Tr\u00e9buchon A, Carron R, Li\u00e9geois-Chauvel C, B\u00e9nar CG, Alario FX. Estimating parallel processing in a language task using single-trial intracerebral electroencephalography. Psychol Sci 2017;28:414-426, doi:10.1177/0956797616681296.",
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.4767855",
     "https://doi.org/10.1177/0956797616681296",
@@ -20,7 +20,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.4767855",
-      "URL": "https://zenodo.org/records/4767855"
+      "URL": "https://zenodo.org/records/4767855",
+      "Version": "1"
     }
   ],
   "GeneratedBy": [
@@ -35,7 +36,7 @@
   ],
   "Version": "1.0.4",
   "EthicsApprovals": [
-    "Comité de Protection des Personnes (CPP, France); written informed consent from patients or legal representatives (Dubarry et al. 2017, Psychological Science 28(4):414-426, doi:10.1177/0956797616681296)."
+    "Comit\u00e9 de Protection des Personnes (CPP, France); written informed consent from patients or legal representatives (Dubarry et al. 2017, Psychological Science 28(4):414-426, doi:10.1177/0956797616681296)."
   ],
   "DatasetDOI": "10.82901/nemar.nm000591"
 }

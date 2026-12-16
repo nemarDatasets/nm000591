@@ -1,0 +1,11 @@
+{
+  "Name": "nm000591 NeuralReport",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "NeuralReport",
+      "Version": "1.0.0"
+    }
+  ]
+}
