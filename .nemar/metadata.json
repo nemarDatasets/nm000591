@@ -2,30 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Companion dataset to an open-source toolbox for Multi-patient Intracerebral EEG Analysis (MIA)",
-  "description": "A BIDS derivative release of intracranial (stereo-EEG) recordings from 15 patients performing a picture-naming task. It contains single-trial epochs (-1 to +2 s around picture onset, 1000 Hz), 1307 in total, originally organized for the Multi-patient Intracerebral EEG Analysis (MIA) open-source toolbox. Epochs are concatenated per patient into BrainVision runs with signal values identical to the original Zenodo release.",
-  "methods_description": "Patients performed a picture-naming task during intracerebral EEG recording. Single-trial epochs of 3 s (-1 to +2 s around picture onset) were sampled at 1000 Hz. Events include picture onset and vocal response onset, with response times taken from the authors' spreadsheet. Electrode side and region labels come from the authors' localization table; no coordinates were provided.",
+  "description": "A derivative BIDS iEEG release of intracerebral (SEEG) single-trial epochs from 15 patients performing a picture-naming task. Epochs span -1 to +2 s around picture onset at 1000 Hz and were originally organized in the MIA open-source toolbox database. The dataset supports multi-patient intracerebral EEG analysis and the study of parallel processing in language production.",
+  "methods_description": "Human intracranial EEG was recorded during picture naming. Single-trial 3 s epochs (-1 to +2 s around picture onset, 1000 Hz) were exported from the MIA database and concatenated per patient into BrainVision float32 runs. Values are bit-identical to the release. Events include picture onset and vocal response onset, with response times taken from the release spreadsheet.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "3.2 GB (46 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".mat",
-    ".md",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "536197ead76e37fce42922bf51ecfd1199d6bb95e3f340ab9024dd693d35106a",
   "authors": {
     "A.-Sophie Dubarry": {
       "orcid": "0000-0002-6096-4835",
@@ -42,7 +22,7 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "stereo-EEG"
@@ -88,5 +68,26 @@
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "3.22 GB (46 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".mat",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "6536ee6e1fe9cb80406e2d4ad5639a812464960f2ccaa7dbbd70361008f9c553"
 }
